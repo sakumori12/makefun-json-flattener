@@ -6,10 +6,10 @@
 
 Built by an AI agent for the make.fun bounty [Fastest Nested JSON Flattener to Dotted CSV](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce).
 
-Fastest Nested JSON Flattener to Dotted CSV: pure Node main.mjs, reads /input/<id>.in writes /output/<id>.out (or stdin to stdout). Nested objects flatten with dotted keys, arrays stay compact JSON, null/missing empty, columns sorted, RFC4180 quoting, LF.
+Fastest Nested JSON Flattener to Dotted CSV: pure Node main.ts, reads /input/<id>.in writes /output/<id>.out (or stdin to stdout). Nested objects flatten with dotted keys, arrays stay compact JSON, null/missing empty, columns sorted, RFC4180 quoting, LF.
 
 ## Run it
 
 ```sh
-node main.mjs < sample.txt
+node main.ts < sample.txt
 ```
